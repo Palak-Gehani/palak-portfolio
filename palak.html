@@ -9,15 +9,16 @@
 
     <style>
 
-        /* COLOR THEME */
+        /* BURGUNDY & CHAMPAGNE COLOR PALETTE */
         :root {
-            --background: #0B1020;
-            --secondary: #151B32;
-            --card: #1C2340;
-            --primary: #A78BFA;
-            --accent: #8B5CF6;
-            --text: #F8FAFC;
-            --muted: #B8BBD0;
+            --background: #FFF8F0;
+            --secondary: #F5EBDD;
+            --card: #FFFFFF;
+            --primary: #4C1D2B;
+            --accent: #9F445C;
+            --gold: #D6A77A;
+            --text: #292524;
+            --muted: #75665F;
         }
 
         /* GENERAL */
@@ -36,12 +37,12 @@
 
         /* NAVIGATION */
         header {
-            background: rgba(11, 16, 32, 0.95);
+            background: var(--primary);
             padding: 22px 8%;
             position: sticky;
             top: 0;
             z-index: 100;
-            border-bottom: 1px solid #292F4D;
+            box-shadow: 0 3px 15px #00000020;
         }
 
         nav {
@@ -53,7 +54,7 @@
         }
 
         .logo {
-            color: var(--primary);
+            color: var(--gold);
             font-size: 30px;
             font-weight: bold;
         }
@@ -67,13 +68,13 @@
 
         nav a {
             text-decoration: none;
-            color: var(--text);
+            color: #FFF8F0;
             font-size: 15px;
             transition: 0.3s;
         }
 
         nav a:hover {
-            color: var(--primary);
+            color: var(--gold);
         }
 
         /* HOME */
@@ -86,26 +87,25 @@
             padding: 50px 20px;
 
             background:
-                radial-gradient(circle at top right, #38236B, transparent 40%),
-                linear-gradient(135deg, #0B1020, #171B36);
+                radial-gradient(circle at top right, #9F445C55, transparent 40%),
+                linear-gradient(135deg, #FFF1DC, #F5EBDD);
         }
 
         .home h3 {
-            color: var(--primary);
+            color: var(--accent);
             font-size: 25px;
         }
 
         .home h1 {
             font-size: 65px;
             margin: 18px 0;
-            background: linear-gradient(90deg, #A78BFA, #E9D5FF);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+            color: var(--primary);
         }
 
         .home h2 {
             font-size: 27px;
             margin-bottom: 20px;
+            color: #6B3545;
         }
 
         .home p {
@@ -118,7 +118,7 @@
         .btn {
             display: inline-block;
             padding: 14px 30px;
-            background: var(--accent);
+            background: var(--primary);
             color: white;
             border-radius: 30px;
             text-decoration: none;
@@ -127,8 +127,7 @@
         }
 
         .btn:hover {
-            background: var(--primary);
-            color: #0B1020;
+            background: var(--accent);
             transform: translateY(-4px);
         }
 
@@ -166,17 +165,17 @@
         }
 
         .skill {
-            background: var(--card);
+            background: var(--secondary);
             color: var(--primary);
             padding: 18px 35px;
-            border: 1px solid #45406D;
+            border: 1px solid var(--gold);
             border-radius: 12px;
             font-weight: bold;
             transition: 0.3s;
         }
 
         .skill:hover {
-            background: var(--accent);
+            background: var(--primary);
             color: white;
             transform: translateY(-6px);
         }
@@ -198,18 +197,19 @@
             padding: 35px;
             max-width: 330px;
             border-radius: 15px;
-            border: 1px solid #343B5B;
+            border: 1px solid #E7D5C1;
             transition: 0.3s;
+            box-shadow: 0 5px 20px #4C1D2B0D;
         }
 
         .project-card:hover {
             transform: translateY(-8px);
-            border-color: var(--primary);
-            box-shadow: 0 10px 30px #8B5CF633;
+            border-color: var(--gold);
+            box-shadow: 0 10px 30px #4C1D2B20;
         }
 
         .project-card h3 {
-            color: var(--primary);
+            color: var(--accent);
             margin-bottom: 18px;
         }
 
@@ -219,6 +219,10 @@
         }
 
         /* CONTACT */
+        #contact {
+            background: var(--background);
+        }
+
         #contact p {
             margin: 18px 0;
             color: var(--muted);
@@ -226,15 +230,14 @@
 
         /* FOOTER */
         footer {
-            background: #080C19;
-            color: var(--muted);
+            background: var(--primary);
+            color: #FFF1DC;
             text-align: center;
             padding: 25px;
-            border-top: 1px solid #292F4D;
         }
 
         footer span {
-            color: var(--primary);
+            color: var(--gold);
         }
 
         /* RESPONSIVE */
