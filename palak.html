@@ -4,9 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Palak Gehani | Portfolio</title>
 
     <style>
+
+        /* COLOR THEME */
+        :root {
+            --background: #0B1020;
+            --secondary: #151B32;
+            --card: #1C2340;
+            --primary: #A78BFA;
+            --accent: #8B5CF6;
+            --text: #F8FAFC;
+            --muted: #B8BBD0;
+        }
+
+        /* GENERAL */
         * {
             margin: 0;
             padding: 0;
@@ -16,18 +30,18 @@
         }
 
         body {
-            background: #fff8fb;
-            color: #333;
+            background: var(--background);
+            color: var(--text);
         }
 
-        /* Navigation */
+        /* NAVIGATION */
         header {
-            background: white;
-            padding: 20px 8%;
+            background: rgba(11, 16, 32, 0.95);
+            padding: 22px 8%;
             position: sticky;
             top: 0;
             z-index: 100;
-            box-shadow: 0 2px 10px #00000010;
+            border-bottom: 1px solid #292F4D;
         }
 
         nav {
@@ -39,94 +53,111 @@
         }
 
         .logo {
-            color: #d63384;
-            font-size: 28px;
+            color: var(--primary);
+            font-size: 30px;
+            font-weight: bold;
         }
 
         nav ul {
             display: flex;
             list-style: none;
-            gap: 25px;
+            gap: 28px;
             flex-wrap: wrap;
         }
 
         nav a {
             text-decoration: none;
-            color: #333;
-            font-weight: 600;
+            color: var(--text);
+            font-size: 15px;
+            transition: 0.3s;
         }
 
         nav a:hover {
-            color: #d63384;
+            color: var(--primary);
         }
 
-        /* Home */
+        /* HOME */
         .home {
-            min-height: 85vh;
+            min-height: 90vh;
             display: flex;
             justify-content: center;
             align-items: center;
             text-align: center;
             padding: 50px 20px;
-            background: linear-gradient(135deg, #ffe0ed, #fce7f3);
+
+            background:
+                radial-gradient(circle at top right, #38236B, transparent 40%),
+                linear-gradient(135deg, #0B1020, #171B36);
         }
 
         .home h3 {
+            color: var(--primary);
             font-size: 25px;
         }
 
         .home h1 {
-            font-size: 60px;
-            color: #d63384;
-            margin: 15px 0;
+            font-size: 65px;
+            margin: 18px 0;
+            background: linear-gradient(90deg, #A78BFA, #E9D5FF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
         .home h2 {
+            font-size: 27px;
             margin-bottom: 20px;
         }
 
         .home p {
-            max-width: 550px;
-            line-height: 1.8;
-            margin: 0 auto 30px;
+            max-width: 600px;
+            margin: 0 auto 35px;
+            line-height: 1.9;
+            color: var(--muted);
         }
 
         .btn {
             display: inline-block;
-            background: #d63384;
+            padding: 14px 30px;
+            background: var(--accent);
             color: white;
-            padding: 13px 28px;
             border-radius: 30px;
             text-decoration: none;
+            font-weight: bold;
             transition: 0.3s;
         }
 
         .btn:hover {
-            background: #a61e62;
-            transform: translateY(-3px);
+            background: var(--primary);
+            color: #0B1020;
+            transform: translateY(-4px);
         }
 
-        /* Common Sections */
+        /* COMMON SECTIONS */
         section:not(.home) {
-            padding: 75px 10%;
+            padding: 85px 10%;
             text-align: center;
         }
 
         .heading {
-            font-size: 35px;
-            color: #d63384;
-            margin-bottom: 35px;
+            font-size: 38px;
+            color: var(--primary);
+            margin-bottom: 40px;
         }
 
-        /* About */
+        /* ABOUT */
+        #about {
+            background: var(--secondary);
+        }
+
         .about-content {
             max-width: 750px;
             margin: auto;
             font-size: 17px;
             line-height: 2;
+            color: var(--muted);
         }
 
-        /* Skills */
+        /* SKILLS */
         .skills-container {
             display: flex;
             justify-content: center;
@@ -135,21 +166,26 @@
         }
 
         .skill {
-            background: #fce0ed;
-            color: #a61e62;
+            background: var(--card);
+            color: var(--primary);
             padding: 18px 35px;
+            border: 1px solid #45406D;
             border-radius: 12px;
             font-weight: bold;
             transition: 0.3s;
         }
 
         .skill:hover {
-            background: #d63384;
+            background: var(--accent);
             color: white;
-            transform: translateY(-5px);
+            transform: translateY(-6px);
         }
 
-        /* Projects */
+        /* PROJECTS */
+        #projects {
+            background: var(--secondary);
+        }
+
         .project-container {
             display: flex;
             justify-content: center;
@@ -158,42 +194,52 @@
         }
 
         .project-card {
-            background: white;
-            padding: 30px;
-            max-width: 320px;
+            background: var(--card);
+            padding: 35px;
+            max-width: 330px;
             border-radius: 15px;
-            box-shadow: 0 5px 20px #00000010;
+            border: 1px solid #343B5B;
             transition: 0.3s;
         }
 
         .project-card:hover {
             transform: translateY(-8px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px #8B5CF633;
         }
 
         .project-card h3 {
-            color: #d63384;
-            margin-bottom: 15px;
+            color: var(--primary);
+            margin-bottom: 18px;
         }
 
         .project-card p {
-            line-height: 1.7;
+            color: var(--muted);
+            line-height: 1.8;
         }
 
-        /* Contact */
+        /* CONTACT */
         #contact p {
-            margin: 15px 0;
+            margin: 18px 0;
+            color: var(--muted);
         }
 
-        /* Footer */
+        /* FOOTER */
         footer {
-            background: #d63384;
-            color: white;
+            background: #080C19;
+            color: var(--muted);
             text-align: center;
-            padding: 22px;
+            padding: 25px;
+            border-top: 1px solid #292F4D;
         }
 
-        /* Responsive */
+        footer span {
+            color: var(--primary);
+        }
+
+        /* RESPONSIVE */
         @media (max-width: 600px) {
+
             nav {
                 flex-direction: column;
             }
@@ -204,22 +250,31 @@
             }
 
             .home h1 {
-                font-size: 38px;
+                font-size: 42px;
+            }
+
+            .home h2 {
+                font-size: 21px;
+            }
+
+            .heading {
+                font-size: 30px;
             }
 
             section:not(.home) {
-                padding: 55px 7%;
+                padding: 60px 7%;
             }
         }
+
     </style>
 </head>
 
 <body>
 
-    <!-- Navigation -->
+    <!-- NAVIGATION -->
     <header>
         <nav>
-            <h2 class="logo">Palak</h2>
+            <h2 class="logo">Palak.</h2>
 
             <ul>
                 <li><a href="#home">Home</a></li>
@@ -231,24 +286,29 @@
         </nav>
     </header>
 
-    <!-- Home -->
+    <!-- HOME -->
     <section class="home" id="home">
         <div>
             <h3>Hello, I'm</h3>
+
             <h1>Palak Gehani</h1>
+
             <h2>Aspiring Web Developer</h2>
 
             <p>
-                Welcome to my personal portfolio!
                 I am a student passionate about technology,
-                programming and creating beautiful websites.
+                programming and creative problem solving.
+                I love learning new skills and turning ideas
+                into beautiful digital experiences.
             </p>
 
-            <a href="#about" class="btn">Explore My Portfolio</a>
+            <a href="#about" class="btn">
+                Explore My Portfolio
+            </a>
         </div>
     </section>
 
-    <!-- About -->
+    <!-- ABOUT -->
     <section id="about">
         <h2 class="heading">About Me</h2>
 
@@ -256,18 +316,20 @@
             <p>
                 Hi! I'm Palak Gehani.
 
-                I am a student who loves exploring technology
-                and web development. I enjoy learning programming
-                languages, improving my skills and building
-                creative projects.
+                I am a student interested in technology
+                and web development. I enjoy exploring
+                programming languages, learning new concepts
+                and building creative projects.
 
-                My goal is to become a skilled developer
-                and turn my ideas into reality.
+                I believe every new skill is an opportunity
+                to grow. My goal is to become a skilled
+                developer and create meaningful digital
+                experiences.
             </p>
         </div>
     </section>
 
-    <!-- Skills -->
+    <!-- SKILLS -->
     <section id="skills">
         <h2 class="heading">My Skills</h2>
 
@@ -281,7 +343,7 @@
         </div>
     </section>
 
-    <!-- Projects -->
+    <!-- PROJECTS -->
     <section id="projects">
         <h2 class="heading">My Projects</h2>
 
@@ -289,35 +351,44 @@
 
             <div class="project-card">
                 <h3>Personal Portfolio</h3>
+
                 <p>
-                    My first portfolio website created
-                    using HTML and CSS.
+                    A personal portfolio website designed
+                    using HTML and CSS to showcase my skills,
+                    introduction and projects.
                 </p>
             </div>
 
             <div class="project-card">
                 <h3>Future Projects</h3>
+
                 <p>
-                    More creative and exciting projects
-                    coming soon!
+                    I am exploring new technologies and
+                    looking forward to creating more
+                    exciting projects.
                 </p>
             </div>
 
         </div>
     </section>
 
-    <!-- Contact -->
+    <!-- CONTACT -->
     <section id="contact">
-        <h2 class="heading">Contact Me</h2>
+        <h2 class="heading">Let's Connect</h2>
 
-        <p>Let's connect and learn together!</p>
         <p>Email: Add your email here</p>
+
         <p>GitHub: Add your GitHub profile link here</p>
+
+        <p>Thank you for visiting my portfolio!</p>
     </section>
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer>
-        <p>© 2026 Palak Gehani | All Rights Reserved</p>
+        <p>
+            © 2026 <span>Palak Gehani</span>.
+            All Rights Reserved.
+        </p>
     </footer>
 
 </body>
